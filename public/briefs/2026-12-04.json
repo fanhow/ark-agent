@@ -1,10 +1,10 @@
 {
   "date": "2026-12-04",
-  "generatedAt": "2026-12-04T06:21:00+08:00",
-  "headline": "2026年12月4日市場盤後回顧與多位專家視角分析",
+  "generatedAt": "2026-12-04T19:42:10+08:00",
+  "headline": "2026 年 12 月初全球市場動態觀察與分析",
   "stance": {
     "score": 1,
-    "label": "整體市場偏向樂觀"
+    "label": "整體樂觀"
   },
   "market": [
     {
@@ -15,7 +15,7 @@
       "note": "前次可取得的已收盤資料；非即時行情",
       "asOf": "2026-12-03",
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261204&response=json",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "unit": "點"
     },
     {
@@ -26,7 +26,7 @@
       "note": "前次可取得的已收盤資料；非即時行情",
       "asOf": "2026-12-03",
       "source": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?stockNo=2330&date=20261204&response=json",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "unit": "元"
     },
     {
@@ -37,7 +37,7 @@
       "note": "Yahoo Finance 已收盤日 K；日期為美東交易日。資料延遲可能存在。",
       "asOf": "2026-12-03",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=1mo",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "unit": "點"
     },
     {
@@ -48,7 +48,7 @@
       "note": "Yahoo Finance 已收盤日 K；日期為美東交易日。資料延遲可能存在。",
       "asOf": "2026-12-03",
       "source": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=1mo",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "unit": "點"
     },
     {
@@ -59,7 +59,7 @@
       "note": "查不到／待更新：TimeoutError",
       "asOf": null,
       "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-13&coed=2026-12-04",
-      "fetchedAt": "2026-12-04T06:21:00+08:00"
+      "fetchedAt": "2026-12-04T19:42:10+08:00"
     },
     {
       "label": "聯邦基金有效利率",
@@ -69,7 +69,7 @@
       "note": "紐約 Fed EFFR，非 FOMC 目標區間；前值變動待更新",
       "asOf": "2026-12-02",
       "source": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/10.json",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "unit": "%"
     }
   ],
@@ -84,20 +84,16 @@
         "role": "分散風險",
         "framework": "黃金沒有利息收入，應搭配實質利率、美元與避險需求觀察；流動性緊縮時也可能被賣出。期貨有轉倉與基差，不等同現貨或持有報酬。",
         "reference": "https://www.gold.org/goldhub/research/relevance-of-gold-as-a-strategic-asset",
-        "value": 3679.5,
-        "change": 1.428,
-        "asOf": "2026-12-02",
-        "previousAsOf": "2026-12-01",
-        "ageDays": 2,
+        "value": 3770.89990234375,
+        "change": 2.484,
+        "asOf": "2026-12-03",
+        "previousAsOf": "2026-12-02",
+        "ageDays": 1,
         "source": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=3mo",
-        "fetchedAt": "2026-12-04T06:20:37+08:00",
+        "fetchedAt": "2026-12-04T19:41:48+08:00",
         "note": "Yahoo Finance GC=F 日 K；保守排除交易所當日資料。連續報價可能換月，單次漲跌不是可實現持有報酬。",
         "contract": "Gold Feb 27",
         "history": [
-          {
-            "date": "2026-11-03",
-            "value": 3940.39990234375
-          },
           {
             "date": "2026-11-04",
             "value": 4073.0
@@ -177,6 +173,10 @@
           {
             "date": "2026-12-02",
             "value": 3679.5
+          },
+          {
+            "date": "2026-12-03",
+            "value": 3770.89990234375
           }
         ],
         "status": "available"
@@ -196,7 +196,7 @@
         "previousAsOf": null,
         "ageDays": null,
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-06-07&coed=2026-12-04",
-        "fetchedAt": "2026-12-04T06:20:37+08:00",
+        "fetchedAt": "2026-12-04T19:41:48+08:00",
         "note": "查不到／待更新：TimeoutError",
         "history": [],
         "status": "unavailable"
@@ -216,7 +216,7 @@
         "previousAsOf": null,
         "ageDays": null,
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2026-06-07&coed=2026-12-04",
-        "fetchedAt": "2026-12-04T06:20:37+08:00",
+        "fetchedAt": "2026-12-04T19:41:48+08:00",
         "note": "查不到／待更新：TimeoutError",
         "history": [],
         "status": "unavailable"
@@ -236,7 +236,7 @@
         "previousAsOf": null,
         "ageDays": null,
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-06-07&coed=2026-12-04",
-        "fetchedAt": "2026-12-04T06:20:37+08:00",
+        "fetchedAt": "2026-12-04T19:41:48+08:00",
         "note": "查不到／待更新：TimeoutError",
         "history": [],
         "status": "unavailable"
@@ -256,7 +256,7 @@
         "previousAsOf": null,
         "ageDays": null,
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-06-07&coed=2026-12-04",
-        "fetchedAt": "2026-12-04T06:20:37+08:00",
+        "fetchedAt": "2026-12-04T19:41:48+08:00",
         "note": "查不到／待更新：TimeoutError",
         "history": [],
         "status": "unavailable"
@@ -276,7 +276,7 @@
         "previousAsOf": null,
         "ageDays": null,
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-06-07&coed=2026-12-04",
-        "fetchedAt": "2026-12-04T06:20:37+08:00",
+        "fetchedAt": "2026-12-04T19:41:48+08:00",
         "note": "查不到／待更新：TimeoutError",
         "history": [],
         "status": "unavailable"
@@ -296,7 +296,7 @@
         "previousAsOf": null,
         "ageDays": null,
         "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-06-07&coed=2026-12-04",
-        "fetchedAt": "2026-12-04T06:20:37+08:00",
+        "fetchedAt": "2026-12-04T19:41:48+08:00",
         "note": "查不到／待更新：TimeoutError",
         "history": [],
         "status": "unavailable"
@@ -317,7 +317,7 @@
       "note": "官方排程；預期值、前值與實際值查不到／待更新。",
       "source": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
       "dataDate": "2026-12-04",
-      "fetchedAt": "2026-12-04T06:20:38+08:00"
+      "fetchedAt": "2026-12-04T19:41:48+08:00"
     }
   ],
   "recap": [
@@ -330,17 +330,17 @@
     "title": "EP 187.如果不為薪水工作？犀利哥談「人生選擇權」用投資換取你想要的時間",
     "date": "2026-09-12",
     "points": [
-      "2026-12-03 美股主要指數多數收漲，S&P 500 +0.06%，那斯達克 +0.34%。",
-      "台股加權指數2026-12-03收於42043.09點，上漲1.918%。",
-      "費城半導體指數大漲3.9%，顯示半導體及創新科技表現強勁。",
-      "聯邦基金有效利率維持在3.89%，無明顯變動。",
-      "缺乏關鍵美國10年債殖利率與多項總經數據限制判斷深度。"
+      "市場最能滿足你的台美股系統「ARK 方舟運算」提供下載連結與官方Line帳號。",
+      "Podcast 節目主題談以投資換取想要的時間，內容不涉及個股推薦與投資建議。",
+      "節目資料以 2026 年 9 月 12 日發布，最新集數未必今天可用。",
+      "Podcast 文字為理財心得分享，過去績效不代表未來。",
+      "以上資深專家觀點均依公開框架推演，非個人實際發言。"
     ],
     "note": "已核實 Apple ID 對應「方舟運算」。僅讀 RSS 簡介，未收聽音訊。 最新可得集數不一定為今日。",
     "url": "https://player.soundon.fm/p/049c00d3-d675-461e-9a11-522694633cdb/episodes/8976319f-a1c2-4b44-85c9-4c4bda75724b",
     "description": "市場最能滿足你的台美股系統「ARK 方舟運算」下載連結： https://onelink.to/zcd4s6 方舟官方 Line 帳號： https://line.me/R/ti/p/@708uxaza 任何系統使用上的問題歡迎至官方Line私訊提問 大俠個人的理財心得分享， 文字內容沒有對個股進行推薦。 以上資料為舉例說明，不代表未來實際績效。投資人因不同時間進場，將有不同之投資績效，過去之績效亦不代表未來績效之保證。 -- Hosting provided by SoundOn",
     "source": "https://feeds.soundon.fm/podcasts/049c00d3-d675-461e-9a11-522694633cdb.xml",
-    "fetchedAt": "2026-12-04T06:20:38+08:00"
+    "fetchedAt": "2026-12-04T19:41:48+08:00"
   },
   "board": {
     "status": "unavailable",
@@ -350,42 +350,42 @@
   "lenses": {
     "buffett": {
       "stance": 1,
-      "take": "依巴菲特公開框架推演，台股加權指數及多數美股指數收漲，顯示企業現金流穩健與估值尚有安全邊際。然而缺乏美國10年債殖利率等關鍵利率數據，限制判斷利率對資產價格的壓力。",
+      "take": "依公開框架推演，巴菲特會關注台積電和美股等標的的估值與企業現金流，台積電股價小幅上升符合安全邊際考量，但美債殖利率資料缺失限制了利率重力的判斷。",
       "watch": "企業現金流、估值與安全邊際"
     },
     "marks": {
       "stance": 1,
-      "take": "依馬克斯公開框架推演，市場情緒穩定，S&P 500 與那斯達克小幅上漲，信用風險亦未有明顯擴散。可惜缺失金融情勢指標（NFCI）數據，難以全面評估風險溢酬變動。",
+      "take": "依公開框架推演，馬克斯會聚焦市場情緒與風險溢酬，若觀察台股與美股隱含波動資料缺乏，風險溢酬判斷有限，短線波動小幅走高反映情緒仍偏正面。",
       "watch": "市場情緒、信用風險與風險溢酬"
     },
     "dalio": {
       "stance": null,
-      "take": "依達利歐公開框架推演，因無法取得10年實質殖利率及政府債務最新資料，難以判斷長短期債務週期與全天候配置的狀況。現有利率資料僅能觀察聯邦基金有效利率維持在3.89%。",
+      "take": "依公開框架推演，達利歐聚焦實質利率和債務週期，因美國 10 年實質殖利率缺資料，債務負擔及長短期債務周期難以判斷，整體態度保持中立。",
       "watch": "實質利率、資產相關性與債務"
     },
     "druckenmiller": {
       "stance": 1,
-      "take": "依卓肯米勒公開框架推演，流動性指標有限，但聯邦基金利率未變顯示貨幣政策持穩，小幅美股上漲可能反映流動性偏寬鬆。缺乏完整央行政策轉折訊號，限制判斷政策風向。",
+      "take": "依公開框架推演，卓肯米勒關注流動性與央行政策，聯邦基金有效利率維持高位顯示貨幣政策仍然緊縮，但股市穩定上漲指向流動性充裕，支持正向立場。",
       "watch": "流動性方向與政策轉折"
     },
     "wood": {
       "stance": 1,
-      "take": "依伍德公開框架推演，費半指數大漲3.9%，顯示創新科技股活力強勁，支持五年期顛覆式創新成長觀點。惟對個別創新企業估值及資金成本變動資料有限，須持續觀察。",
+      "take": "依公開框架推演，伍德會關注ARK創新企業及成長機會，費城半導體指數大漲 3.9% 須留意科技產業創新動能，但因缺乏具體企業營收與估值資料，判斷仍有限。",
       "watch": "創新企業成長、估值與資金成本"
     },
     "huang": {
-      "stance": null,
-      "take": "依黃仁勳公開框架推演，費半指數上漲利於反映AI運算需求提升與資料中心投資增溫。但缺乏具體資料中心資本支出與供應鏈能力變化，限制判斷長期趨勢。",
+      "stance": 1,
+      "take": "依公開框架推演，黃仁勳會看運算需求與資料中心建設，費城半導體強勢表現側面反應運算硬體需求，台積電價格上漲也支持供應鏈景氣，資料中心投資續強。",
       "watch": "運算需求、資料中心投資與供應能力"
     },
     "wei": {
       "stance": 1,
-      "take": "依魏哲家公開框架推演，台積電股價小幅上漲，符合先進製程與封裝需求持續改善預期。但匯率資料缺失，且缺乏完整客戶訂單能見度，判斷仍受限制。",
+      "take": "依公開框架推演，魏哲家著眼先進製程產能與訂單能見度，台積電股價穩健上升是其訂單穩定的反映，但缺乏匯率全面資訊，影響判斷匯率風險的完整性。",
       "watch": "先進封裝產能、訂單與匯率"
     },
     "nadella": {
-      "stance": null,
-      "take": "依納德拉公開框架推演，S&P 500 與那斯達克小幅走高反映一定的雲端採用與企業資本支出穩定。然而缺乏具體雲端採用率及投資回報數據，剛好無法完整評估。",
+      "stance": 1,
+      "take": "依公開框架推演，納德拉會關注雲端資本支出及企業採用情況，S&P 500 與那斯達克小幅成長顯示市場資本支出趨向穩健，但缺乏企業投資回報率資料限制結論深度。",
       "watch": "雲端採用、資本支出與投資回報"
     }
   },
@@ -394,105 +394,105 @@
       "title": "台股加權",
       "url": "https://www.twse.com.tw/rwd/zh/afterTrading/FMTQIK?date=20261204&response=json",
       "dataDate": "2026-12-03",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "ok"
     },
     {
       "title": "台積電",
       "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?stockNo=2330&date=20261204&response=json",
       "dataDate": "2026-12-03",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "ok"
     },
     {
       "title": "S&P 500",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EGSPC?interval=1d&range=1mo",
       "dataDate": "2026-12-03",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "ok"
     },
     {
       "title": "那斯達克",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EIXIC?interval=1d&range=1mo",
       "dataDate": "2026-12-03",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "ok"
     },
     {
       "title": "美國 10 年債殖利率",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-11-13&coed=2026-12-04",
       "dataDate": null,
-      "fetchedAt": "2026-12-04T06:21:00+08:00",
+      "fetchedAt": "2026-12-04T19:42:10+08:00",
       "status": "unavailable"
     },
     {
       "title": "聯邦基金有效利率",
       "url": "https://markets.newyorkfed.org/api/rates/unsecured/effr/last/10.json",
       "dataDate": "2026-12-02",
-      "fetchedAt": "2026-12-04T06:20:38+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "ok"
     },
     {
       "title": "道瓊",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EDJI?interval=1d&range=1mo",
       "dataDate": "2026-12-03",
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "ok"
     },
     {
       "title": "費城半導體",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5ESOX?interval=1d&range=1mo",
       "dataDate": "2026-12-03",
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "ok"
     },
     {
       "title": "黃金期貨",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/GC%3DF?interval=1d&range=3mo",
-      "dataDate": "2026-12-02",
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "dataDate": "2026-12-03",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "ok"
     },
     {
       "title": "WTI 原油現貨",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2026-06-07&coed=2026-12-04",
       "dataDate": null,
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "unavailable"
     },
     {
       "title": "日圓 USD/JPY",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXJPUS&cosd=2026-06-07&coed=2026-12-04",
       "dataDate": null,
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "unavailable"
     },
     {
       "title": "VIX 波動率",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS&cosd=2026-06-07&coed=2026-12-04",
       "dataDate": null,
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "unavailable"
     },
     {
       "title": "美國 10 年實質殖利率",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2026-06-07&coed=2026-12-04",
       "dataDate": null,
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "unavailable"
     },
     {
       "title": "Chicago Fed 金融情勢",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2026-06-07&coed=2026-12-04",
       "dataDate": null,
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "unavailable"
     },
     {
       "title": "Fed 廣義美元指數",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2026-06-07&coed=2026-12-04",
       "dataDate": null,
-      "fetchedAt": "2026-12-04T06:20:37+08:00",
+      "fetchedAt": "2026-12-04T19:41:48+08:00",
       "status": "unavailable"
     },
     {
@@ -500,14 +500,14 @@
       "url": "https://www.bea.gov/news/schedule/ics/online-calendar-subscription.ics",
       "status": "ok",
       "note": "本週擷取 1 筆；不表示所有總經事件皆已涵蓋",
-      "fetchedAt": "2026-12-04T06:20:38+08:00"
+      "fetchedAt": "2026-12-04T19:41:48+08:00"
     },
     {
       "title": "BLS 經濟行事曆",
       "url": "https://www.bls.gov/schedule/news_release/bls.ics",
       "status": "unavailable",
       "note": "查不到／待更新：HTTPError",
-      "fetchedAt": "2026-12-04T06:20:38+08:00"
+      "fetchedAt": "2026-12-04T19:41:48+08:00"
     },
     {
       "title": "Fed 已發布演說",
@@ -515,7 +515,7 @@
       "dataDate": "2026-12-04",
       "status": "ok",
       "note": "本週 0 筆已核實紀錄",
-      "fetchedAt": "2026-12-04T06:20:38+08:00"
+      "fetchedAt": "2026-12-04T19:41:48+08:00"
     },
     {
       "title": "FOMC 會議日曆",
@@ -523,19 +523,19 @@
       "dataDate": "2026-12-04",
       "status": "ok",
       "note": "本週 0 筆已核實紀錄",
-      "fetchedAt": "2026-12-04T06:20:38+08:00"
+      "fetchedAt": "2026-12-04T19:41:48+08:00"
     },
     {
       "title": "證交所開休市日曆",
       "url": "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json&date=20260101",
       "dataDate": "2026-12-04",
-      "fetchedAt": "2026-12-04T06:20:37+08:00"
+      "fetchedAt": "2026-12-04T19:41:48+08:00"
     },
     {
       "title": "方舟運算 RSS",
       "url": "https://feeds.soundon.fm/podcasts/049c00d3-d675-461e-9a11-522694633cdb.xml",
       "dataDate": "2026-09-12",
-      "fetchedAt": "2026-12-04T06:20:38+08:00"
+      "fetchedAt": "2026-12-04T19:41:48+08:00"
     }
   ],
   "calendar": {
@@ -544,7 +544,7 @@
     "status": "verified",
     "note": "官方年度日曆列為交易日；臨時停市仍以證交所公告為準",
     "source": "https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule?response=json&date=20260101",
-    "fetchedAt": "2026-12-04T06:20:37+08:00"
+    "fetchedAt": "2026-12-04T19:41:48+08:00"
   },
   "status": "partial",
   "note": "真實來源擷取完成，但總經覆蓋尚未齊全。所有金額與漲跌僅代表標示日期，利率用中性色。",
